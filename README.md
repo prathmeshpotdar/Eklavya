@@ -5,11 +5,13 @@ Create .env Create a file named .env in the same folder and paste your key insid
 
 Bash
 OPENAI_API_KEY=sk-proj-your-key-here
+
 2. Install Dependencies
 Run this command in your terminal to install the necessary libraries:
 
 Bash
 pip install streamlit openai python-dotenv
+
 3. Run the App
 Execute the following command in your terminal:
 
